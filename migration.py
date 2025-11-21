@@ -1,6 +1,6 @@
 import os 
 import sqlite3 
-from PIL import Image
+from PIL import Image # i used pillow library
 import io
 import mysql.connector
 
